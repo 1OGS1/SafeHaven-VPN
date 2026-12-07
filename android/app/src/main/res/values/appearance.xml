@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SafeHaven VPN</string>
+    <color name="launcher_background">#FFFFFF</color>
+    <style name="Theme.SafeHaven" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#77F0DC</item>
+        <item name="android:colorBackground">#102633</item>
+        <item name="android:windowBackground">#102633</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

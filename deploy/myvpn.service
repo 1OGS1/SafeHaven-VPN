@@ -1,0 +1,20 @@
+[Unit]
+Description=My VPN account and access API
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=myvpn
+StateDirectoryMode=0700
+EnvironmentFile=/etc/myvpn.env
+WorkingDirectory=/opt/myvpn
+ExecStart=/opt/myvpn/node /opt/myvpn/main.mjs
+Restart=on-failure
+RestartSec=5s
+UMask=0077
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+
